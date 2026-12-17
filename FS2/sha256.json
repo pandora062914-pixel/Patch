@@ -1,9 +1,9 @@
-{"format":1,"version":639330627138389828,"files":[{"path":"curpatchinfo.dat","sha256":"77d1885045136af1ce4bd63173477af9e603e3571e2fc3aadb7d052616996ba5","size":4},
+{"format":1,"version":639330630089780168,"files":[{"path":"curpatchinfo.dat","sha256":"77d1885045136af1ce4bd63173477af9e603e3571e2fc3aadb7d052616996ba5","size":4},
 {"path":"ddraw.dll","sha256":"3646f8be70eff9d5a9dc6181c82b2f2272f6b5d947be8f3d27610427f6b09fd5","size":1199616},
 {"path":"FindHack.exe","sha256":"946aa277117ce7e1d440c21fc3eb1f94fca86de0f2d7f79a1cad574c80cf62be","size":267264},
 {"path":"for2.bin","sha256":"afb7193b1e8b2eaee45ae95c8bc2a830bcf21933758d26d17a3cc023afdd9a98","size":778240},
 {"path":"FORMAT.CFG","sha256":"f354785cbabf86ded96a7768299aa2e3aa6bae000518caadd9a1fff62452a9dc","size":892},
-{"path":"Fs2online.exe","sha256":"de828cbb5416dde3e2d5c0454e60fda8b6aa4215f8056ce440f38cad264386f8","size":50688},
+{"path":"Fs2online.exe","sha256":"4023beaacf02e1d2c7386b269e489632a83bbcc31feb40b8ad4c7da66e733fbf","size":53760},
 {"path":"gameserver.dat","sha256":"9cd5b5922717d1eb792da19ba3bbe4847d6b6e9b202e7094e4f6bf67a0a7b5cf","size":402},
 {"path":"KOR_LANG.CFG","sha256":"054c7e55e4ef40a5c23088b0347310c92f1683dbdfaeefc775d6dbc81b9b4f16","size":837},
 {"path":"Mp3dec.asi","sha256":"d3f3217fac27bcaf06bd47174eac0f20f0b00b71d96762962d141f646308a5a6","size":125952},
@@ -3605,4 +3605,4 @@
 {"path":"updatepatch.bin","sha256":"3b39513b7121cbe479ac6331785ae19cfb35f883e14d2d629b9335b08352df2e","size":40960},
 {"path":"usernotice.dat","sha256":"584eacc413f444114c9ab91b478416ac3272e3341e6612ba4b1f555d0fb3cdac","size":1273},
 {"path":"winmm.dll","sha256":"e8f4b4542767ce3fcb401c90a9512e49152fe2d947d9d1e3c0b27176d2b83cc1","size":167936},
-{"path":"WZSOFTMAIN.jpg","sha256":"37451e70e876f6326b596a0744010bdd4cae89c3881c434a8a75052b09ceea81","size":57089}],"gameHost":"112.164.24.164","api":"https://112.164.24.164/","github":"https://raw.githubusercontent.com/pandora062914-pixel/Patch/main/FS2/sha256.json"}
+{"path":"WZSOFTMAIN.jpg","sha256":"37451e70e876f6326b596a0744010bdd4cae89c3881c434a8a75052b09ceea81","size":57089}]}
